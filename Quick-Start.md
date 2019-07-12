@@ -20,7 +20,7 @@ For example:
 Beacause our project supports all the features what the ethereum supports ,you  can use all the  features just like using ethereum, excepting for the following two points:
 * The feature of mining  is Not Support in the version of 0.2.1 yet.
 * Its anonymous characteristics,make we can’t find out the “From Address” in a transaction.
-Once you use the api,such as eth_getTransactionByHash,  to find out the from address,you can just get “0x0000000000000000000000000000000000000000”.
+Once you use the api,such as eth_getTransactionByHash,  to find out the "From Address",you can just get “0x0000000000000000000000000000000000000000”.
 * For the usage of jsonrpc,please refer to the following link:
 https://github.com/ethereum/wiki/wiki/JSON-RPC#json-rpc-api
 
