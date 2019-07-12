@@ -4,9 +4,11 @@
 * Now,you can launch the gvc by using this command 
 
     `./gvc`
+
 or attach it by using
 
     `./gvc attach`
+
 If you want to open the rpc service,you can also use the commands what the ethereum support.
 For example:
 
