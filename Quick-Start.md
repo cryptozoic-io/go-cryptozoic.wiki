@@ -1,5 +1,5 @@
 ### Download and run
-* Up to now, we have already released a verion for linux, you can download it by clicking this link : [gvc-stable-0.2.1](https://github.com/cryptozoic-io/support/blob/master/downloads/gvc/gvc-stable-0.2.1.tar).
+* Up to now, we have already released a verion for linux, you can download it by clicking this link : [gvc-stable-0.2.1](https://github.com/cryptozoic-io/support/blob/master/downloads/gvc/gvc-stable-0.2.1.tar?raw=true).
 * Before you running the gvc, please install the latest distribution of Go if you don't have it already.
 * Now,you can launch the gvc by using this command 
 
