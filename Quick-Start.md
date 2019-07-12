@@ -3,14 +3,14 @@
 * Before you running the gvc, please install the latest distribution of Go if you don't have it already.
 * Now,you can launch the gvc by using this command 
 
-        ./gvc
+    ./gvc
 or attach it by using
 
-        ./gvc attach
+    ./gvc attach
 If you want to open the rpc service,you can also use the commands what the ethereum support.
 For example:
 
-        nohup ./gvc  --rpc  --ws --rpcapi "db,eth,net,personal,web3,txpool"  --rpccorsdomain "*" --wsorigins="*" --syncmode full   &
+    nohup ./gvc  --rpc  --ws --rpcapi "db,eth,net,personal,web3,txpool"  --rpccorsdomain "*" --wsorigins="*" --syncmode full   &
 
 
 
