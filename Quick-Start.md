@@ -14,6 +14,22 @@ For example:
 
 `nohup ./gvc  --rpc  --ws --rpcapi "db,eth,net,personal,web3,txpool"  --rpccorsdomain "*" --wsorigins="*" --syncmode full   &`
 
+####Addtional:
+account is default forbidden in rpc api. if you want to use accout api.read the options
+
+ACCOUNT OPTIONS:
+>
+  --unlock value           Comma separated list of accounts to unlock
+>
+  --password value         Password file to use for non-interactive password 
+> 
+  --signer value           External signer (url or path to ipc file)
+>
+  --allow-insecure-unlock  Allow insecure account unlocking when account-related 
+
+For example:
+you can use the account api by add the option "--allow-insecure-unlock".like this:
+`nohup ./gvc  --rpc  --ws --rpcapi "db,eth,net,personal,web3,txpool"  --rpccorsdomain "*" --wsorigins="*" --syncmode full  --allow-insecure-unlock &`
 
 
 ### Usage:
