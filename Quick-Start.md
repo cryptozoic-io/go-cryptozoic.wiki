@@ -14,7 +14,9 @@ For example:
 
 `nohup ./gvc  --rpc  --ws --rpcapi "db,eth,net,personal,web3,txpool"  --rpccorsdomain "*" --wsorigins="*" --syncmode full   &`
 
-####Addtional:
+
+#### Addtional:
+
 account is default forbidden in rpc api. if you want to use accout api.read the options
 
 ACCOUNT OPTIONS:
