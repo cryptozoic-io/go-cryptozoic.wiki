@@ -12,7 +12,7 @@ or attach it by using
 If you want to open the rpc service,you can also use the commands what the ethereum support.
 For example:
 
-`nohup ./gvc  --rpc  --ws --rpcapi "db,eth,net,personal,web3,txpool"  --rpccorsdomain "*" --wsorigins="*" --syncmode full   &`
+`nohup ./gvc  --rpc  --ws --rpcapi "db,eth,net,personal,web3,txpool"  --rpccorsdomain "*" --wsorigins="*" &`
 
 
 #### Addtional:
