@@ -14,6 +14,8 @@ For example:
 
 `nohup ./gvc  --rpc  --ws --rpcapi "db,eth,net,personal,web3,txpool"  --rpccorsdomain "*" --wsorigins="*" &`
 
+If your want to stop it,please use the following command in order to close it safely.
+`killall -q --signal SIGINT gvc`
 
 #### Addtional:
 
