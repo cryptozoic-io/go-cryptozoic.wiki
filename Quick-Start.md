@@ -31,7 +31,7 @@ ACCOUNT OPTIONS:
 
 For example:
 you can use the account api by add the option "--allow-insecure-unlock".like this:
-`nohup ./gvc  --rpc  --ws --rpcapi "db,eth,net,personal,web3,txpool"  --rpccorsdomain "*" --wsorigins="*" --syncmode full  --allow-insecure-unlock &`
+`nohup ./gvc  --rpc  --ws --rpcapi "db,eth,net,personal,web3,txpool"  --rpccorsdomain "*" --wsorigins="*" --allow-insecure-unlock &`
 
 
 ### Usage:
